@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca Online Senai</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   <div class="fundo">
+    <img src="img/Logo SAB.png" alt="" srcset="">
+   </div>
+  
+   <div class="header" >
+    <h1>Olá Seja-Bem vindo a Biblioteca virtual do Senai</h1>
+    <h2>Preenchar os dados abaixo para acessar o nosso catalogo</>
+   </div>
+  <div class="formulario">
+  <label for="nome">Nome Completo</label>
+  <input type="text" id="nome" required>
+
+  <label for="numero">Numero de Telefone</label>
+  <input type="number" id="numero" required>
+
+  <label for="RA">Codigo RA</label>
+  <input type="text" id="RA">
+
+  <label for="Senha">Senha</label>
+  <input type="password" id="RA">
+
+
+
+
+  <button type="submit" onclick="salvareentrar" >Entrar</button>
+
+  </div>
+
+  <script>
+    function salvareentrar () {
+      window.location.href="catalogo.html"
+    }
+  </script>
+  
+</body>
+</html>
